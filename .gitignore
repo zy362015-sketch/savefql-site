@@ -1,0 +1,12 @@
+# 依赖
+node_modules/
+# 部署平台本地状态
+.vercel/
+.netlify/
+# 系统杂项
+.DS_Store
+Thumbs.db
+# 预览截图（体积大，不必进仓库；如需展示可单独放）
+# assets/preview-*.png
+lh-report.json
+.npm-cache-lh/

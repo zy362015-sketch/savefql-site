@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaveFQL · 张雨鑫的病情进展（学习练习页）</title>
+  <meta name="description" content="关于 22 岁开源社区伙伴张雨鑫（fuqiuluo / 伏秋洛）病情进展的信息整理页。本页为网页制作学习练习，非官方页面。">
+
+  <!-- ===== 社交分享卡片（Open Graph / Twitter Card）=====
+       不配这几行，分享到微信/QQ/X 时只会显示一条光秃秃的链接 -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="SaveFQL · 张雨鑫的病情进展（学习练习页）">
+  <meta property="og:description" content="非官方学习练习页。信息整理自 PangBaiWork/SaveFQL，内容以原仓库与官方筹款页为准。">
+  <meta property="og:image"       content="assets/preview-desktop.png">
+  <meta property="og:locale"      content="zh_CN">
+  <meta name="twitter:card"       content="summary_large_image">
+
+  <!-- ===== favicon ===== -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- ===== 主题色：影响手机浏览器地址栏配色 ===== -->
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ============ 顶部练习声明 ============ -->
+  <!-- 这个横幅必须放在 body 最前面、且视觉上最显眼的位置 -->
+  <div class="practice-banner" role="note">
+    <strong>⚠️ 学习练习页 · 非官方</strong>
+    <span>本页由学习者按公开 README 内容整理而成，用于网页制作练习。一切信息以
+      <a href="https://github.com/PangBaiWork/SaveFQL" target="_blank" rel="noopener">原始仓库 SaveFQL</a>
+      与官方筹款页为准。本页不收集、不转达任何捐款。</span>
+  </div>
+
+  <!-- ============ 页头：标题 + 当前状态 ============ -->
+  <header class="site-header">
+    <h1>SaveFQL</h1>
+    <p class="tagline">持续跟踪 · 帮助一位 22 岁的年轻网络安全与开源社区伙伴对抗病魔</p>
+    <p class="meta">
+      <span>主人公：张雨鑫（GitHub <a href="https://github.com/fuqiuluo" target="_blank" rel="noopener">@fuqiuluo</a>，社区常称「伏秋洛」）</span>
+      <span>当前地点：长沙市中心医院 · 急诊 ICU</span>
+      <span>信息更新：<time datetime="2026-12-05">2026-12-05</time></span>
+    </p>
+  </header>
+
+  <main>
+    <!-- ============ 关键进展 + 行动按钮 ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title">最新关键进展</h2>
+      <p class="highlight">
+        2026-12-03 上午已经顺利<strong>撤除 ECMO</strong>
+      </p>
+      <p class="hero-actions">
+        <a class="btn btn-primary"
+           href="https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b"
+           target="_blank" rel="noopener">
+          前往轻松筹官方项目页（捐助 / 转发）
+        </a>
+        <a class="btn btn-ghost"
+           href="https://github.com/PangBaiWork/SaveFQL"
+           target="_blank" rel="noopener">
+          查看原始仓库
+        </a>
+      </p>
+      <p class="note">
+        轻松筹需使用移动端打开，PC 端无法正常触发支付。社区与本页维护者不经手任何捐款，
+        请认准上方的官方筹款链接，谨防私下收款的诈骗行为。
+      </p>
+    </section>
+
+    <!-- ============ 关于他 ============ -->
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">关于他</h2>
+      <p>
+        张雨鑫今年 22 岁，是湖南中南林业科技大学的大四在读学生，也是活跃在 QQBot 开源社区
+        与移动安全领域的年轻开发者。
+      </p>
+      <p>
+        他家庭条件很苦，父母来自广西玉林市陆川县滩面镇，常年在工地打零工维生。靠着自己的
+        拼命努力，他主攻 Android 逆向、内核开发与移动安全，先后在字节跳动、阿里巴巴实习，
+        并且已经成功拿到了阿里巴巴的转正 Offer。
+      </p>
+      <p>
+        本来他美好的人生才刚刚要开始，但在 Offer 即将开奖的前一周，他在学校宿舍倒下了。
+      </p>
+
+      <h3>他在开源社区留下和参与过的部分项目</h3>
+      <ul class="project-list">
+        <li><code>unidbg-fetch-qsign</code> / <code>Shamrock</code></li>
+        <li><code>ZygiskNext</code></li>
+        <li><a href="https://github.com/fuqiuluo/amice" target="_blank" rel="noopener">amice</a>（基于 Rust 的 LLVM 混淆与指令级 VMP 框架）</li>
+        <li>
+          <a href="https://github.com/fuqiuluo/ice3tier" target="_blank" rel="noopener">ice3tier</a> /
+          <a href="https://github.com/fuqiuluo/rnidbg" target="_blank" rel="noopener">rnidbg</a> /
+          <a href="https://github.com/fuqiuluo/android-wuwa" target="_blank" rel="noopener">android-wuwa</a> /
+          <a href="https://github.com/fuqiuluo/RanchuWoA" target="_blank" rel="noopener">RanchuWoA</a>
+        </li>
+      </ul>
+      <p>
+        大家熟知的
+        <a href="https://github.com/Mrs4s/go-cqhttp" target="_blank" rel="noopener">go-cqhttp</a>、
+        <a href="https://github.com/LagrangeDev/Lagrange.Core" target="_blank" rel="noopener">Lagrange.Core</a>、
+        <a href="https://github.com/icqqjs/icqq" target="_blank" rel="noopener">icqq</a>
+        等 QQBot 协议及其相关衍生开源项目，都离不开他背后挥洒的汗水。
+      </p>
+    </section>
+
+    <!-- ============ 事发经过 ============ -->
+    <section class="incident" aria-labelledby="incident-title">
+      <h2 id="incident-title">事发经过</h2>
+      <ul>
+        <li>11 月 25 日下午三点多，张雨鑫在学校宿舍时突发心源性猝死晕倒。</li>
+        <li>在场室友第一时间对他进行了紧急心肺复苏（CPR），随后由辅导员紧急送往<strong>长沙市中心医院</strong>抢救。</li>
+        <li>在医院历经近 4 个小时的全力抢救，他的心跳才得以恢复，随后被转入急诊 ICU 重症监护室，目前已紧急启用 <strong>ECMO（人工肺）</strong>维持生命体征。</li>
+        <li>
+          目前医院诊断为：<strong>呼吸心跳骤停（心源性可能性大）、心肺复苏后缺氧缺血性脑病</strong>、
+          心律失常、代谢性酸中毒、高乳酸血症、心肌损害、肝功能不全、横纹肌溶解症等。
+          由于多器官受损，目前他的生命体征依然极不稳定，随时面临危险。
+        </li>
+        <li>ECMO 光开机费用就要 <strong>6–7 万元</strong>，加上 ICU 每日的运转、监护、用药及抢救，每天的费用高达 <strong>1–2 万元</strong>。</li>
+        <li>更加雪上加霜的是，<strong>目前无医保可供报销</strong>，所有治疗费用全部需要家庭自费承担。</li>
+        <li>常年在工地打零工的父母，在出事后的短短几天内就已经耗尽了家里全部积蓄和亲友借款，面对 ICU 每天上万元的账单已彻底无力支撑。</li>
+      </ul>
+    </section>
+
+    <!-- ============ 进展记录（由 main.js 渲染） ============ -->
+    <section class="timeline" aria-labelledby="timeline-title">
+      <h2 id="timeline-title">进展记录</h2>
+      <p class="section-note">
+        以下条目由 <code>content.js</code> 中的数据自动生成，倒序排列。
+      </p>
+      <!-- 这个 ol 会被 JS 填充；为空时也有提示文案 -->
+      <ol id="timeline-list" class="timeline-list" aria-live="polite">
+        <li class="timeline-empty">正在加载进展记录…（若长时间无内容，请检查 main.js 是否加载）</li>
+      </ol>
+    </section>
+
+    <!-- ============ 帮忙转发 ============ -->
+    <section class="share" aria-labelledby="share-title">
+      <h2 id="share-title">帮忙转发扩散</h2>
+      <p>
+        2026-11-28：非常感谢各位社区的小伙伴接力。目前短视频平台扩散还是较少，
+        如果您方便转发到技术群、朋友圈或论坛，可以直接复制下面这段话：
+      </p>
+      <blockquote id="share-text" class="share-text">
+大家帮帮忙！unidbg-fetch-qsign 和 Shamrock 的作者 fuqiuluo（伏秋洛/张雨鑫，22岁，大四学生）在11月25日下午于学校宿舍时突发心脏骤停，室友紧急CPR并送医抢救4小时才恢复心跳，现在在长沙市中心医院急诊ICU靠ECMO维持生命。
+因为没有医保，ECMO开机6-7万加上每天一两万的ICU费用全部自费，家里父母在工地打零工已经彻底撑不住了。用过他开源项目的朋友、或者路过的同行，求大家搭把手捐一点或者帮忙转发扩散一下！
+轻松筹链接：https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b
+跟进仓库：https://github.com/PangBaiWork/SaveFQL
+      </blockquote>
+      <button id="copy-btn" class="btn btn-primary" type="button">复制转发文案</button>
+      <output id="copy-status" class="copy-status" aria-live="polite"></output>
+    </section>
+
+    <!-- ============ 联络与说明 ============ -->
+    <section class="notice" aria-labelledby="notice-title">
+      <h2 id="notice-title">联络与说明</h2>
+      <ul>
+        <li>
+          <strong>交流群</strong>：943577597（QQ 群），这是 fuqiuluo 本人的群，
+          目前由社区朋友代为维系，非家属官方群。群因一些特殊问题不再开放。
+        </li>
+        <li>
+          <strong>资金安全声明</strong>：社区和原仓库维护者不经手任何捐款，所有善款请认准
+          <a href="https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b" target="_blank" rel="noopener">轻松筹官方链接</a>
+          （款项由平台直达患者家属），谨防任何私下收款的诈骗行为。
+        </li>
+        <li>更多详情，请转到筹款链接。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      本页面为网页制作学习练习作品，内容整理自
+      <a href="https://github.com/PangBaiWork/SaveFQL" target="_blank" rel="noopener">PangBaiWork/SaveFQL</a>，
+      非官方发布，不用于任何商业用途。
+    </p>
+    <p>如有信息出入，请以原始仓库和官方筹款页为准。</p>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
